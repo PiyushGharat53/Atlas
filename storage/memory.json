@@ -1,0 +1,103 @@
+[
+  {
+    "id": "aa60723f-77d0-4fc0-9739-d32de078f0fb",
+    "category": "personal",
+    "key": "dog_name",
+    "value": "Bunny",
+    "created_at": "2026-06-30T23:20:19",
+    "updated_at": "2026-06-30T23:29:36",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": []
+  },
+  {
+    "id": "231fe7c3-b091-45d9-8b91-08e999d5c430",
+    "category": "preferences",
+    "key": "favourite_car",
+    "value": "Virtus",
+    "created_at": "2026-06-30T23:39:25",
+    "updated_at": "2026-06-30T23:39:25",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": []
+  },
+  {
+    "id": "566f7c2b-ed9b-4bdc-a4b8-0912e431c08e",
+    "category": "education",
+    "key": "course",
+    "value": "Computer Engineering",
+    "created_at": "2026-06-30T23:40:13",
+    "updated_at": "2026-07-05T14:09:37",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": []
+  },
+  {
+    "id": "4fb91413-5c63-49b9-83e8-09a8f7856b0e",
+    "category": "personal",
+    "key": "location",
+    "value": "Mumbai",
+    "created_at": "2026-06-30T23:40:40",
+    "updated_at": "2026-06-30T23:40:40",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": []
+  },
+  {
+    "id": "a1e33b4e-d48f-4348-8945-d086fea8f8c0",
+    "category": "projects",
+    "key": "current_project",
+    "value": "Atlas",
+    "created_at": "2026-07-02T20:26:56",
+    "updated_at": "2026-07-06T15:58:16",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": [
+      "I'm building Atlas."
+    ],
+    "previous_value": "atlas"
+  },
+  {
+    "id": "eceffe9a-db9c-4f65-ac21-7e78be966ee3",
+    "category": "general",
+    "key": "note_i_usually_study_after_10_pm",
+    "value": "I usually study after 10 PM",
+    "created_at": "2026-07-02T20:27:29",
+    "updated_at": "2026-07-02T20:27:29",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": []
+  },
+  {
+    "id": "3bc251de-201b-42d4-866b-597b3b5fe2f2",
+    "category": "devices",
+    "key": "laptop",
+    "value": "Lenovo LOQ",
+    "created_at": "2026-07-02T22:12:53",
+    "updated_at": "2026-07-02T22:13:49",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": []
+  },
+  {
+    "id": "b041110f-ef51-401e-b2a5-5b6d2695f31e",
+    "category": "personal",
+    "key": "name",
+    "value": "hydra",
+    "source": "user_explicit",
+    "confidence": 100,
+    "evidence_count": 1,
+    "evidence": [
+      "my name is hydra"
+    ],
+    "created_at": "2026-07-05T16:29:03",
+    "updated_at": "2026-07-05T16:29:03"
+  }
+]
